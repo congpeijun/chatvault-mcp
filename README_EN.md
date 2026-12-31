@@ -243,6 +243,8 @@ The [compatibility record](docs/KEY_COMPATIBILITY.md) covers these **`main` chec
 
 Other operating systems, architectures and client versions still need separate verification.
 
+**WeCom currently has only an experimental local data tool.** The verified scope is macOS x86_64 WeCom `5.0.16` (`91372`); it is not connected to ChatVault's MCP queries, privacy filtering, CLI sync or outbound messaging. Key capture requires an explicitly authorized temporary re-signed copy and must not be generalized to other builds; see [WeCom experimental local data tool](docs/WECOM.md).
+
 | Capability | macOS 4.0 | macOS 4.1 | macOS 4.2 | Windows (in testing; key extraction/core sync verified) | Linux (in testing; key extraction/core sync verified) |
 | --- | --- | --- | --- | --- | --- |
 | Read, query, MCP, REST, `demo` | Supported | Supported | Supported (4.2.2 verification covers only database access with an existing setup) | Supported | Supported |

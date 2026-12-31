@@ -13,6 +13,7 @@ Start with the demo before connecting an account. The [changelog](../CHANGELOG.m
 | 查消息、整理未读、准备会面 / Search, triage and prepare for meetings | [Agent workflows](../skills/chatvault-mcp/SKILL.md) · [Core tools](TOOLS.md#core-fastmcp-tools-40-tools) |
 | 解决连接问题 / Diagnose a connection | [Troubleshooting](CONFIG.md#troubleshooting--faq) · [Local maintenance](MAINTENANCE.md) |
 | 限制可访问的账号和内容 / Scope account access | [Separate accounts](CONFIG.md#separate-local-accounts) · [Connection profiles](TOOLS.md#connection-profile) |
+| 企业微信本地数据库解密（实验性）/ Experimental WeCom local decryption | [WeCom 本地解密](WECOM.md) |
 | 配置消息发送和人工确认 / Configure outbound approval | [Reply controls](REPLY.md) · [Message actions](MESSAGE_ACTIONS.md) |
 | 了解安全边界与对外口径 / Review data scope and talking points | [安全边界与口径](SAFETY.md) · [Safety scope](SAFETY.md#一句话口径--one-sentence-scope) |
 | 从二维码申请加群 / Join groups from QR images | [群二维码自动申请](GROUP_JOIN.md) · [Group join](GROUP_JOIN.md) |
